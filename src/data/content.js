@@ -37,7 +37,7 @@ export const skillGroups = [
     items: ['Django', 'Laravel', 'Flutter', '.NET'] },
   { title: 'Machine Learning & Data Science', icon: 'Brain', accent: 'fuchsia', wide: true,
     blurb: 'Currently my main focus in MCA',
-    items: ['Machine Learning', 'Data Science', 'NumPy', 'Pandas', 'Matplotlib', 'Scikit-learn', 'NLP', 'AI / LLM'] },
+    items: ['Machine Learning', 'Data Science', 'NumPy', 'Pandas', 'Matplotlib', 'Scikit-learn', 'NLP', 'AI / LLM','Rag'] },
   { title: 'Databases', icon: 'Database', accent: 'indigo', blurb: 'Storing & querying data',
     items: ['SQL', 'MySQL', 'SQLite'] },
   { title: 'Tools & Platforms', icon: 'Wrench', accent: 'amber', blurb: 'Day-to-day developer toolkit',

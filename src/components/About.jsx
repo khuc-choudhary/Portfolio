@@ -5,8 +5,8 @@ import Reveal, { SectionHeading } from './Reveal'
 
 const highlights = [
   { Icon: GraduationCap, title: 'Education', text: 'B.Com (Gujarat University) → MCA (L.J. University)' },
-  { Icon: Rocket, title: 'Currently', text: 'Building projects with Django & Laravel, learning ML with Python' },
-  { Icon: Sparkles, title: 'Goal', text: 'Entry-level Software Developer / Trainee role, growing into AI engineering' },
+  { Icon: Rocket, title: 'Currently', text: 'Building projects with Python & AI/ML, learning Machine Learning and Generative AI' },
+  { Icon: Sparkles, title: 'Goal', text: 'Entry-level AI-ML role, growing into AI engineering' },
 ]
 
 // Glowing neural-network "brain": layered nodes with animated connections.
